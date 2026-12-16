@@ -601,7 +601,7 @@ export default function App() {
             onClick={() => handleSectionChange('catalog')}
             className="font-display text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 dark:text-slate-100"
           >
-            AniKatalog
+            Analist
           </button>
 
           {/* Zone 2: Concise single-line nav links */}
